@@ -63,8 +63,18 @@ template code:
        - name: "no_of_slaves"
          type: "int"
          value: '1'
+       - name: "has_coverage"
+         type: "bit"
+         value: '1'
+
 
 The above code shows the code structure of the YAML JTAG interface structure it is found in the directory UVMF_JTAG with the file name jtag_interface.yaml
+
+1. The Interface as the "jtag" namely it is used to hold the data information.
+2. The clock and reset are used in the interface agent as 'clk' and 'rst' is a active low signal.
+3. In the port declaration we declare the input and output signal of JTAG in perspective of Jtag_testbench
+4. In transaction variable we can declare the signals that can used across any class it is like a transaction item
+5. In configuration variable, we can declare the conditions, declare the no of slaves.
 
 
 
