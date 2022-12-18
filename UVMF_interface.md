@@ -1,17 +1,10 @@
 # YAML interface structure
 All interface ports, transaction data, and configuration are declared and initialized with in the interface names in the interface YAML data structure.
-
-template code:  
-
-     uvmf:  
-     interfaces:  
-     "interface_nameA"  
-      properties  
-      environments:  
-     "env_nameA"  
-      properties 
-     "env_nameB"  
-     properties  
+This information is used to create the following content:
+Classes: Transaction, interface level sequence base, random sequence, coverage, driver, monitor, agent, agent configuration, UVM reg predictor.  
+• Package: Protocol package including all classes listed above.   
+• BFMs: Driver and monitor.  
+• Compilation flow: File list and Makefile.  
 
 
 # JTAG interface block Diagram
