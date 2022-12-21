@@ -18,3 +18,25 @@ This information is used to create the following content:
       - bfm_name: jtag_agent_b
         value: ACTIVE
         top_env: jtag
+
+**syntax:**
+             
+              bfm_name: "<name>"
+              value: "ACTIVE|PASSIVE"
+Specifies if the given BFM (specified by "bfm_name") is ACTIVE or PASSIVE for this test bench. If left unspecified the BFM will be ACTIVE.
+
+**Example:**
+
+              active_passive:
+               - bfm_name: jtag_agent_a
+                 value: ACTIVE
+               - bfm_name: jtag_agent_b
+                 value: ACTIVE
+               top_env: jtag
+
+The top level testbench will instantiate the JTAG env (which in turn instantiates the ALU interface agents as well as the environment configuration class
+1.  It facilitates the top-down configuration of the environment, which in turn configures the agents.
+2.  It provides a default sequences and a default test to run
+3.  It provides a simulation directory and makefile/run.do file for compiling and simulating the generated code
+4. The code generated from the bench level config file is specific to the DUT it is testing and in general will be non-reusable 
+code.
